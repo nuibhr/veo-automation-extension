@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow Automation Monitor</title>
+    <link rel="stylesheet" href="side-panel.css">
+</head>
+<body>
+    <div class="side-panel">
+        <div class="header">
+            <h2>📊 Monitor</h2>
+            <button id="closeBtn" class="close-btn">✕</button>
+        </div>
+
+        <div class="monitor-content">
+            <!-- Status Section -->
+            <div class="section">
+                <h3>📈 Status</h3>
+                <div class="status-grid">
+                    <div class="status-item">
+                        <span class="label">สถานะ:</span>
+                        <span class="value" id="statusValue">พร้อม</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label">ความคืบหน้า:</span>
+                        <span class="value" id="progressValue">0/0</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="label">เวลา:</span>
+                        <span class="value" id="timeValue">00:00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="section">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <p class="progress-text" id="progressText">0%</p>
+            </div>
+
+            <!-- Current Image Info -->
+            <div class="section">
+                <h3>🖼️ Current Image</h3>
+                <div class="current-info">
+                    <p id="currentImageName">ไม่มี</p>
+                    <div id="currentImagePreview" class="image-preview-small"></div>
+                </div>
+            </div>
+
+            <!-- Logs Section -->
+            <div class="section">
+                <h3>📋 Logs</h3>
+                <div class="logs-container" id="logsContainer">
+                    <p class="log-item log-info">✅ Extension Ready</p>
+                </div>
+            </div>
+
+            <!-- Statistics -->
+            <div class="section">
+                <h3>📊 Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-label">✅ Completed:</span>
+                        <span class="stat-value" id="completedCount">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">⏳ Processing:</span>
+                        <span class="stat-value" id="processingCount">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">❌ Failed:</span>
+                        <span class="stat-value" id="failedCount">0</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="section">
+                <div class="button-group">
+                    <button id="pauseMonitorBtn" class="btn btn-secondary" disabled>⏸️ Pause</button>
+                    <button id="stopMonitorBtn" class="btn btn-danger" disabled>⏹️ Stop</button>
+                    <button id="clearLogsBtn" class="btn btn-secondary">🗑️ Clear Logs</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Flow Image Automation v1.0</p>
+        </div>
+    </div>
+
+    <script src="side-panel.js"></script>
+</body>
+</html>
